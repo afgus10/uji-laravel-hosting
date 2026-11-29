@@ -19,5 +19,5 @@ laravel_serve(
     name = "uji-laravel-hosting",
     commands = {
     "after_deploy": "php -r 'exit(0);'",
-	},
+    },
 )
