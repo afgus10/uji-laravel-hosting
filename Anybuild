@@ -10,8 +10,8 @@ config = laravel_config(
     php_version = "8.3.29",
     php_public_dir = "public",
     commands = {
-        "after_deploy": "true",
-    },
+    "after_deploy": "php -r 'exit(0);'",
+    }
 )
 
 build = laravel_build(config)
